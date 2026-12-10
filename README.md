@@ -1,5 +1,5 @@
  <p align="center">
-  <img src="https://i.imgur.com/fK3za0H.png" />
+  <img src="https://i.imgur.com/Pg5BARR.png" />
 </p>
 
 <p align="center">
@@ -43,6 +43,7 @@
 ## Misc
 - Key Bind Menu (INSERT DEFAULT)
 - Config
+- FPS Unlocker
 - Fast Exit
 - Active Features
 
